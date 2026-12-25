@@ -39,7 +39,7 @@ func main() {
 			continue
 		}
 
-		//[fe80::1879:fcaf:43df:36d6/64 192.168.0.225/24]
+		//[fe67::1222:1234:4125:3556/64 192.168.0.200/24]
 		addrs, err := iface.Addrs()
 		if err != nil {
 			log.Printf("%s: could not get adresses: %v", iface.Name, err)
